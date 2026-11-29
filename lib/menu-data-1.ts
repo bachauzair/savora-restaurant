@@ -1,0 +1,17 @@
+export const menuData = [
+  { id: 1, name: "Classic Cheeseburger", price: 12.99, category: "Burgers", description: "Premium beef, cheddar, lettuce, tomato, house sauce.", rating: 4.8 },
+  { id: 2, name: "Bacon BBQ Burger", price: 14.50, category: "Burgers", description: "Beef, crispy bacon, BBQ sauce, onion rings.", rating: 4.9 },
+  { id: 3, name: "Spicy Jalapeño Burger", price: 13.99, category: "Burgers", description: "Beef, jalapeños, pepper jack cheese, spicy mayo.", rating: 4.7 },
+  { id: 4, name: "Mushroom Swiss Burger", price: 14.25, category: "Burgers", description: "Beef, sautéed mushrooms, Swiss cheese, aioli.", rating: 4.8 },
+  { id: 5, name: "Veggie Delight Burger", price: 11.99, category: "Burgers", description: "Plant-based patty, avocado, arugula, balsamic glaze.", rating: 4.6 },
+  { id: 6, name: "Margherita Pizza", price: 14.00, category: "Pizza", description: "Fresh mozzarella, tomato sauce, basil.", rating: 4.9 },
+  { id: 7, name: "Pepperoni Passion Pizza", price: 16.50, category: "Pizza", description: "Mozzarella, tomato sauce, loaded with pepperoni.", rating: 4.8 },
+  { id: 8, name: "BBQ Chicken Pizza", price: 17.00, category: "Pizza", description: "Grilled chicken, BBQ sauce, red onions, cilantro.", rating: 4.7 },
+  { id: 9, name: "Veggie Supreme Pizza", price: 15.50, category: "Pizza", description: "Bell peppers, mushrooms, olives, onions, mozzarella.", rating: 4.6 },
+  { id: 10, name: "Four Cheese Pizza", price: 16.00, category: "Pizza", description: "Mozzarella, parmesan, gorgonzola, fontina.", rating: 4.8 },
+  { id: 11, name: "Truffle Pasta", price: 18.00, category: "Pasta", description: "Fettuccine, creamy truffle sauce, mushrooms.", rating: 4.9 },
+  { id: 12, name: "Classic Bolognese", price: 16.50, category: "Pasta", description: "Slow-cooked meat sauce, rigatoni.", rating: 4.8 },
+  { id: 13, name: "Pesto Genovese", price: 15.50, category: "Pasta", description: "Fresh basil pesto, pine nuts, parmesan, spaghetti.", rating: 4.7 },
+  { id: 14, name: "Spicy Arrabbiata", price: 14.50, category: "Pasta", description: "Tomato sauce, garlic, red chili flakes, penne.", rating: 4.6 },
+  { id: 15, name: "Carbonara", price: 16.00, category: "Pasta", description: "Creamy egg sauce, pancetta, pecorino, spaghetti.", rating: 4.9 },
+];

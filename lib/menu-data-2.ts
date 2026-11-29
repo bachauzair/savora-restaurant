@@ -1,0 +1,17 @@
+export const menuDataPart2 = [
+  { id: 16, name: "Caesar Salad", price: 12.00, category: "Salads", description: "Romaine, croutons, parmesan, Caesar dressing.", rating: 4.7 },
+  { id: 17, name: "Greek Salad", price: 13.50, category: "Salads", description: "Cucumber, tomatoes, kalamata olives, feta, vinaigrette.", rating: 4.8 },
+  { id: 18, name: "Caprese Salad", price: 12.50, category: "Salads", description: "Fresh mozzarella, tomatoes, basil, balsamic glaze.", rating: 4.9 },
+  { id: 19, name: "Quinoa Power Salad", price: 14.00, category: "Salads", description: "Quinoa, kale, avocado, chickpeas, lemon dressing.", rating: 4.6 },
+  { id: 20, name: "Bruschetta", price: 9.50, category: "Starters", description: "Toasted bread, tomatoes, garlic, basil.", rating: 4.8 },
+  { id: 21, name: "Garlic Bread", price: 6.00, category: "Starters", description: "Crusty bread, garlic herb butter.", rating: 4.7 },
+  { id: 22, name: "Fried Calamari", price: 12.50, category: "Starters", description: "Crispy calamari, lemon aioli.", rating: 4.6 },
+  { id: 23, name: "Tiramisu", price: 8.00, category: "Desserts", description: "Classic Italian coffee-flavored dessert.", rating: 4.9 },
+  { id: 24, name: "Chocolate Lava Cake", price: 9.00, category: "Desserts", description: "Warm chocolate cake with molten center.", rating: 4.9 },
+  { id: 25, name: "New York Cheesecake", price: 8.50, category: "Desserts", description: "Creamy cheesecake, strawberry coulis.", rating: 4.8 },
+  { id: 26, name: "Espresso", price: 3.50, category: "Drinks", description: "Strong coffee.", rating: 4.5 },
+  { id: 27, name: "Cappuccino", price: 4.50, category: "Drinks", description: "Espresso, steamed milk, foam.", rating: 4.7 },
+  { id: 28, name: "Lemonade", price: 4.00, category: "Drinks", description: "Freshly squeezed lemon juice.", rating: 4.6 },
+  { id: 29, name: "Iced Tea", price: 3.50, category: "Drinks", description: "Refreshing brewed black tea.", rating: 4.5 },
+  { id: 30, name: "Grilled Salmon", price: 22.00, category: "Main Courses", description: "Salmon fillet, seasonal vegetables, lemon herb sauce.", rating: 4.8 },
+];

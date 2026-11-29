@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# safety
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
